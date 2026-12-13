@@ -96,6 +96,3 @@ All six datasets on a SLURM cluster: `sbatch run_main.sh`.
 - The min-CPS `sliding_window_predict_set` and the OPI/OPS baselines are
   reimplementations of the original released code, so that every method is
   recalibrated on identical folds.
-
----
-Developed with Claude (AI).
