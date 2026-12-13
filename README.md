@@ -1,7 +1,7 @@
 # LMO-CPS: Length-Minimizing Ordinal Conformal Prediction Sets
 
-Reference implementation of *Beyond Unimodality: Length-Minimizing Ordinal
-Conformal Prediction Sets* (LMO-CPS).
+Official code for the AAAI 2027 paper **Beyond Unimodality: Length-Minimizing
+Ordinal Conformal Prediction Sets with Controlled Fragmentation** (LMO-CPS).
 
 LMO-CPS generalizes min-CPS from a single mode-anchored interval to the shortest
 union of at most `M` ordinal ranges covering a probability-mass target. The
